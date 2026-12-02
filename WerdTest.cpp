@@ -98,3 +98,4 @@ TEST(WerdTest, guess_count_success_after_exceeding) {
 	game.guess("Secret");
 	ASSERT_EQ( 6, game.guesses());
 }
+// hi
